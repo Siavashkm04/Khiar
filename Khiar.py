@@ -5,3 +5,4 @@ fruits = {
 }
 for fruit in fruits:
     print(fruit, fruits[fruit])
+    print(f"I have {fruits[fruit]} {fruit}s")
